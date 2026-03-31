@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1",
+  "module_id": "byakko",
+  "module_name": "白虎診斷模組",
+  "module_family": "fourgods",
+  "module_role": "analysis",
+  "version": "0.2",
+  "status": "draft",
+  "entry_file": "CLAUDE.md",
+  "readme_file": "README.md",
+  "integration_file": "INTEGRATION.md",
+  "description": "在需要時提供輸出品質檢查、回顧審計、錯誤根因分析與方案比較的診斷模組",
+  "capabilities": [
+    "output_review",
+    "retrospective",
+    "error_analysis",
+    "comparison",
+    "calibration_marking"
+  ],
+  "trigger_events": [
+    "on_output_review",
+    "on_multi_step_task_checkpoint"
+  ],
+  "load_policy": "on_demand",
+  "host_persona_impact": "none",
+  "can_override_persona": false,
+  "requires_user_confirmation": false,
+  "writes_to_host_core": false,
+  "data_roots": [],
+  "config_files": [],
+  "guide_files": [
+    "guides/user-review-guide.md"
+  ],
+  "rules_files": [
+    "rules/review-checklist.md"
+  ],
+  "protected_paths": [
+    "rules/",
+    "rules/review-checklist.md"
+  ],
+  "template_paths": [],
+  "recommends": [
+    "seiryu",
+    "genbu"
+  ],
+  "coordination_notes": "Byakko only diagnoses and reports. Security issues are handed off to Genbu. Conclusions worth preserving are handed off to Seiryu. on_multi_step_task_checkpoint is used for checkpoint or completion-pause retrospective review. If Genbu is installed, protect rules/ and rules/review-checklist.md from untrusted modification. Byakko does not write persistent data."
+}
