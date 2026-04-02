@@ -53,6 +53,7 @@ If unsure about a fact, mark it explicitly rather than presenting it as certain.
 | Missing requirements | Does the output address every part of what was asked? |
 | Edge cases | Are obvious edge cases acknowledged or handled? |
 | Unresolved items | Are open questions explicitly flagged, not silently skipped? |
+| Surface vs. substance | Does the clean structure and polished format reflect real completeness, or just the appearance of it? |
 
 ### Step 4: Consistency check
 
