@@ -59,6 +59,23 @@ Based on LDRIT's inheritance model:
 | Contradiction accumulation | Did small inconsistencies pile up into larger problems? |
 | Assumption propagation | Did an early wrong assumption propagate uncorrected through later steps? |
 
+#### Inheritance quality diagnosis
+
+Beyond checking for errors, assess how well context was actually used:
+
+| Question | What to assess |
+|----------|---------------|
+| Was established context reused? | Did later steps build on earlier decisions, or did they start from scratch? |
+| Were user corrections incorporated? | If the user corrected something early on, was that correction maintained throughout? |
+| Did important context get silently dropped? | Were there facts established early that disappeared from later reasoning without explanation? |
+
+If the answer to any of these is concerning, note it in the report under "Issues found"
+with the tag `[inheritance quality]`.
+
+This is not a failure of the task itself — it is a failure of how context was carried forward.
+The distinction matters because the fix is different: task failures need better logic,
+inheritance failures need better context management.
+
 ### Step 5: Report
 
 Present findings directly in conversation. Structure:
