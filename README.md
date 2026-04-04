@@ -1,8 +1,8 @@
 # 白虎 Byakko v0.2
 
-**四神系統的第三神 - 診斷與分析**
+**繁體中文** | [English](README_EN.md)
 
-> **English:** Byakko is a diagnostic module for AI assistants. It provides structured output review, retrospective audits, root cause analysis, option comparison, and confidence calibration. Byakko only diagnoses — it never fixes, defends, or overrides. See `CLAUDE.md` for the AI entry point.
+**四神系統的第三神 - 診斷與分析**
 
 ---
 
